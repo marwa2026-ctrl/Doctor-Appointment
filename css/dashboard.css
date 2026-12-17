@@ -1,0 +1,44 @@
+/* ===== Patient dashboard ===== */
+.dash-wrap{padding:calc(var(--nav-h) + 40px) 0 80px}
+.dash-head{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:26px}
+.dash-head h1{font-size:clamp(1.7rem,3vw,2.3rem)}
+.dash-head p{color:var(--muted)}
+
+.dash-grid{display:grid;grid-template-columns:300px 1fr;gap:24px;align-items:start}
+.profile-card{background:#fff;border-radius:24px;padding:24px;box-shadow:var(--shadow-sm);border:1px solid rgba(11,110,117,.06);text-align:center}
+.profile-card .avatar-lg{width:84px;height:84px;border-radius:50%;margin:0 auto 14px;background:linear-gradient(135deg,var(--teal),var(--accent));color:#fff;display:grid;place-items:center;font-family:var(--font);font-size:1.7rem;font-weight:800}
+.profile-card h2{font-size:1.15rem}
+.profile-card .pc-email{color:var(--muted);font-size:.86rem;margin-bottom:16px;word-break:break-word}
+.pc-list{text-align:left;display:flex;flex-direction:column;gap:10px;margin:16px 0;font-size:.86rem}
+.pc-list li{display:flex;gap:10px;align-items:flex-start;color:var(--text)}
+.pc-list svg{width:16px;height:16px;color:var(--teal);flex:none;margin-top:2px}
+
+.dash-panels{display:flex;flex-direction:column;gap:24px}
+.dash-panel{background:#fff;border-radius:24px;padding:26px;box-shadow:var(--shadow-sm);border:1px solid rgba(11,110,117,.06)}
+.dash-panel-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px;flex-wrap:wrap}
+.dash-panel-head h2{font-size:1.1rem}
+.count-badge{background:var(--lav-soft);color:var(--primary);font-family:var(--font);font-weight:700;font-size:.78rem;padding:4px 11px;border-radius:999px}
+
+.appt-item{display:flex;gap:16px;align-items:center;padding:16px;border-radius:18px;border:1px solid rgba(11,110,117,.09);background:#fff;margin-bottom:12px;transition:.25s;flex-wrap:wrap}
+.appt-item:hover{box-shadow:var(--shadow-sm);transform:translateY(-2px)}
+.appt-item img{width:58px;height:58px;border-radius:14px;object-fit:cover;flex:none}
+.appt-info{flex:1;min-width:180px}
+.appt-info h3{font-size:.98rem}
+.appt-info .ai-meta{color:var(--muted);font-size:.8rem;margin-top:2px}
+.appt-info .ai-dept{display:inline-block;font-size:.72rem;font-weight:700;color:var(--teal);background:rgba(57,191,193,.12);padding:3px 9px;border-radius:999px;margin-top:6px}
+.appt-date{text-align:right;font-size:.84rem}
+.appt-date strong{display:block;font-family:var(--font);color:var(--primary)}
+.appt-date small{color:var(--muted)}
+.status{display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:.06em;padding:4px 10px;border-radius:999px;text-transform:uppercase;margin-top:6px}
+.status.confirmed{background:rgba(22,166,117,.14);color:var(--success)}
+.status.cancelled{background:rgba(224,82,82,.12);color:var(--error)}
+.status.completed{background:rgba(57,191,193,.16);color:var(--teal)}
+.appt-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+
+.empty-box{text-align:center;padding:36px 16px;color:var(--muted)}
+.empty-box .eb-icon{width:64px;height:64px;border-radius:20px;margin:0 auto 12px;display:grid;place-items:center;background:var(--bg);color:var(--muted)}
+.empty-box .eb-icon svg{width:28px;height:28px}
+.empty-box h3{font-size:1rem;color:var(--text);margin-bottom:4px}
+.empty-box p{font-size:.86rem;margin-bottom:14px}
+
+@media (max-width:900px){.dash-grid{grid-template-columns:1fr}}

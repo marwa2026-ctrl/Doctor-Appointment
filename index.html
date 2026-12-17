@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MEDICARE — Healthcare Made Simple</title>
+<meta name="description" content="MEDICARE — premium hospital appointment booking platform. Expert care, better health, brighter futures." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="home">
+
+<!-- ============ NAVBAR ============ -->
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand" aria-label="Medicare home">
+      <span class="brand-icon"><i data-lucide="heart-pulse"></i></span>
+      <span class="brand-text">
+        <strong>MEDICARE</strong>
+        <small>Healthcare Made Simple.</small>
+      </span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#doctors">Doctors</a>
+      <a href="#services">Services</a>
+      <a href="#specialties">Specialties</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="icon-btn" id="navSearch" aria-label="Search doctors"><i data-lucide="search"></i></button>
+      <div id="authArea" class="auth-area"></div>
+      <a href="appointment.html" class="btn btn-primary btn-sm nav-cta">Book Appointment</a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu"><i data-lucide="menu"></i></button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ MOBILE SIDEBAR ============ -->
+<aside class="sidebar" id="sidebar" aria-label="Mobile navigation">
+  <div class="sidebar-head">
+    <span class="brand-icon"><i data-lucide="heart-pulse"></i></span>
+    <strong>MEDICARE</strong>
+    <button class="icon-btn" id="sidebarClose" aria-label="Close menu"><i data-lucide="x"></i></button>
+  </div>
+  <nav class="sidebar-links">
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#doctors">Doctors</a>
+    <a href="#services">Services</a>
+    <a href="#specialties">Specialties</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="sidebar-foot" id="sidebarAuth"></div>
+</aside>
+<div class="scrim" id="scrim"></div>
+
+<main>
+<!-- ============ HERO (dark, heart network) ============ -->
+<section class="hero hero-dark" id="home">
+  <div class="hero-glow g1" aria-hidden="true"></div>
+  <div class="hero-glow g2" aria-hidden="true"></div>
+  <div class="hero-dots" aria-hidden="true"></div>
+
+  <div class="container hero-grid">
+    <!-- LEFT COPY -->
+    <div class="hero-copy reveal">
+      <span class="hero-eyebrow"><span class="hero-dot"></span> MULTI-SPECIALTY HOSPITAL</span>
+
+      <h1 class="hero-title">
+        Expert Care.<br>
+        Better Health.<br>
+        <span class="hero-title-grad">Brighter Futures.</span>
+      </h1>
+
+      <p class="hero-subitalic">Healthcare Made Simple.</p>
+
+      <p class="hero-desc">
+        Experience exceptional healthcare with trusted specialists, advanced medical facilities,
+        and personalized treatment designed around you.
+      </p>
+
+      <div class="hero-cta">
+        <a href="appointment.html" class="btn hero-btn-light">
+          <i data-lucide="calendar"></i> Book an Appointment
+        </a>
+        <a href="#doctors" class="btn hero-btn-outline">
+          Meet Our Specialists <i data-lucide="arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="hero-contact-row">
+        <span><i data-lucide="map-pin"></i> 24 Wellness Avenue, Medical District, Springfield</span>
+        <span><i data-lucide="phone"></i> <a href="tel:+18005550199">+1 (800) 555-0199</a></span>
+      </div>
+    </div>
+
+    <!-- RIGHT VISUAL -->
+    <div class="hero-visual reveal" aria-hidden="true">
+      <div class="hv-stage">
+        <div class="hv-rings"><span></span><span></span><span></span></div>
+        <!-- <svg class="hero-network" id="heroNetwork" viewBox="0 0 600 600" role="img" aria-label="Anatomical heart network visualization"></svg> -->
+         <img src="Gear Factor _ Flying Brain Concept _ 3D Mesh (1).png" alt="">
+        <div class="hv-label l1">AORTA</div>
+        <div class="hv-label l2">RIGHT ATRIUM</div>
+        <div class="hv-label l3">LEFT VENTRICLE</div>
+        <div class="hv-label l4">APEX</div>
+      </div>
+    </div>
+  </div>
+
+  <a href="#about" class="hero-scroll" aria-label="Scroll to about section">
+    <span>SCROLL</span>
+    <i></i>
+  </a>
+</section>
+
+<!-- ============ STATISTICS ============ -->
+<section class="stats" aria-label="Medicare statistics">
+  <div class="container">
+    <div class="stats-grid reveal">
+      <div class="stat-card">
+        <span class="stat-icon"><i data-lucide="stethoscope"></i></span>
+        <strong class="stat-num" data-count="25" data-suffix="+">0</strong>
+        <span class="stat-label">Expert Doctors</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-icon"><i data-lucide="building-2"></i></span>
+        <strong class="stat-num" data-count="15" data-suffix="+">0</strong>
+        <span class="stat-label">Departments</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-icon"><i data-lucide="users"></i></span>
+        <strong class="stat-num" data-count="10000" data-suffix="+">0</strong>
+        <span class="stat-label">Happy Patients</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-icon"><i data-lucide="headset"></i></span>
+        <strong class="stat-num" data-count="24" data-suffix="/7">0</strong>
+        <span class="stat-label">Patient Support</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about section" id="about">
+  <div class="container about-grid">
+    <div class="about-media reveal">
+      <img src="https://i.pinimg.com/736x/8e/3c/88/8e3c888e2c4496b907589078e442c4c4.jpg"
+           alt="Medicare healthcare professionals" loading="lazy" />
+      <div class="float-card fc1">
+        <span class="fc-icon"><i data-lucide="shield-check"></i></span>
+        <div><strong>12+ Years</strong><small>of trusted service</small></div>
+      </div>
+      <div class="float-card fc2">
+        <span class="fc-icon"><i data-lucide="heart-pulse"></i></span>
+        <div><strong>98%</strong><small>patient satisfaction</small></div>
+      </div>
+    </div>
+
+    <div class="about-content reveal">
+      <span class="eyebrow">ABOUT MEDICARE</span>
+      <h2 class="section-title">Compassionate Care. <span class="grad-text">Advanced Medicine.</span></h2>
+      <p>
+        MEDICARE is a modern, multi-specialty healthcare platform built around one idea: healthcare
+        should feel simple, human, and reassuring. From your first consultation to long-term recovery,
+        our specialists work together to deliver care that is precise, kind, and completely centered on you.
+      </p>
+
+      <div class="about-points">
+        <div class="ap-item">
+          <span class="ap-icon"><i data-lucide="target"></i></span>
+          <div><h4>Our Mission</h4><p>To make quality healthcare accessible, transparent and genuinely convenient for every patient.</p></div>
+        </div>
+        <div class="ap-item">
+          <span class="ap-icon"><i data-lucide="eye"></i></span>
+          <div><h4>Our Vision</h4><p>To become the most trusted digital-first hospital experience in the region.</p></div>
+        </div>
+        <div class="ap-item">
+          <span class="ap-icon"><i data-lucide="users"></i></span>
+          <div><h4>Our Team</h4><p>25+ board-certified specialists across 15 departments, supported by dedicated nursing staff.</p></div>
+        </div>
+        <div class="ap-item">
+          <span class="ap-icon"><i data-lucide="microscope"></i></span>
+          <div><h4>Our Facilities</h4><p>Modern diagnostics, imaging, laboratory and emergency units under one roof.</p></div>
+        </div>
+      </div>
+
+      <a href="#doctors" class="btn btn-primary">Explore Our Specialists <i data-lucide="arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SPECIALTIES (HANGING PINS) ============ -->
+
+<section class="specialties section" id="specialties">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">OUR SPECIALTIES</span>
+      <h2 class="section-title">
+        Departments Built Around <span class="grad-text">Your Needs</span>
+      </h2>
+      <p class="section-sub">
+        Eight core specialties, each led by experienced consultants and supported by modern diagnostics.
+      </p>
+    </div>
+
+    <div class="specialties-slider">
+      <button class="specialty-arrow prev" id="specialtyPrev" aria-label="Previous specialties">
+        <i data-lucide="chevron-left"></i>
+      </button>
+
+      <div class="specialties-viewport" id="specialtiesViewport">
+        <div class="hanging-grid" id="hangingGrid"></div>
+      </div>
+
+      <button class="specialty-arrow next" id="specialtyNext" aria-label="Next specialties">
+        <i data-lucide="chevron-right"></i>
+      </button>
+    </div>
+
+    <div class="specialties-pagination">
+      <span id="specialtySlideCount">01 / 08</span>
+      <div class="specialty-progress">
+        <span id="specialtyProgress"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ DOCTORS ============ -->
+<section class="doctors section" id="doctors">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">MEET OUR SPECIALISTS</span>
+      <h2 class="section-title">Find the Right Doctor <span class="grad-text">for You</span></h2>
+      <p class="section-sub">Search, filter and sort our specialists to find the perfect match for your healthcare needs.</p>
+    </div>
+
+    <!-- TOOLBAR -->
+    <div class="doc-toolbar reveal" role="search">
+      <div class="tool search-tool">
+        <button class="tool-btn" id="searchToggle" aria-label="Toggle search"><i data-lucide="search"></i></button>
+        <input type="search" id="docSearch" class="search-input" placeholder="Search doctors by name…" aria-label="Search doctors by name" />
+      </div>
+
+      <div class="tool">
+        <button class="tool-btn" data-pop="deptPop" aria-haspopup="true" aria-expanded="false">
+          <i data-lucide="stethoscope"></i><span>Department</span><i data-lucide="chevron-down"></i>
+        </button>
+        <div class="popover" id="deptPop"></div>
+      </div>
+
+      <div class="tool">
+        <button class="tool-btn" data-pop="filterPop" aria-haspopup="true" aria-expanded="false">
+          <i data-lucide="sliders-horizontal"></i><span>Filter</span><i data-lucide="chevron-down"></i>
+        </button>
+        <div class="popover" id="filterPop"></div>
+      </div>
+
+      <div class="tool">
+        <button class="tool-btn" data-pop="sortPop" aria-haspopup="true" aria-expanded="false">
+          <i data-lucide="arrow-up-down"></i><span>Sort</span><i data-lucide="chevron-down"></i>
+        </button>
+        <div class="popover" id="sortPop"></div>
+      </div>
+
+      <button class="btn btn-ghost btn-sm" id="clearFilters"><i data-lucide="rotate-ccw"></i> Clear</button>
+    </div>
+
+    <div class="active-filters" id="activeFilters"></div>
+    <div class="doc-grid" id="docGrid"></div>
+    <p class="empty-state" id="docEmpty" hidden>No doctors match your search. Try clearing the filters.</p>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="services section" id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">WHAT WE OFFER</span>
+      <h2 class="section-title">Comprehensive <span class="grad-text">Medical Services</span></h2>
+      <p class="section-sub">From emergencies to everyday checkups — everything your family needs, in one place.</p>
+    </div>
+
+    <div class="service-grid">
+      <!-- Emergency -->
+      <article class="service-card reveal">
+        <div class="svc-art">
+          <div class="ambulance">
+            <span class="amb-body"></span>
+            <span class="amb-cab"></span>
+            <span class="amb-cross">+</span>
+            <span class="amb-wheel w1"></span>
+            <span class="amb-wheel w2"></span>
+          </div>
+          <span class="amb-road"></span>
+        </div>
+        <h3>Emergency Care</h3>
+        <p>24/7 trauma and emergency response with rapid triage and dedicated resuscitation units.</p>
+        <a href="appointment.html?dept=cardiology" class="svc-link">Learn More <i data-lucide="arrow-right"></i></a>
+      </article>
+
+      <!-- Online Consultation -->
+      <article class="service-card reveal">
+        <div class="svc-art">
+          <div class="consult-screen">
+            <span class="cs-bar"></span>
+            <span class="cs-bubble b1"></span>
+            <span class="cs-bubble b2"></span>
+            <span class="cs-bubble b3"></span>
+          </div>
+        </div>
+        <h3>Online Consultation</h3>
+        <p>Secure video consultations with specialists from the comfort of your home.</p>
+        <a href="appointment.html" class="svc-link">Learn More <i data-lucide="arrow-right"></i></a>
+      </article>
+
+      <!-- Laboratory -->
+      <article class="service-card reveal">
+        <div class="svc-art">
+          <div class="tube">
+            <span class="tube-liquid"></span>
+            <span class="tube-glass"></span>
+          </div>
+          <span class="tube-stand"></span>
+        </div>
+        <h3>Laboratory Testing</h3>
+        <p>Accredited lab services with fast, accurate results delivered digitally.</p>
+        <a href="appointment.html" class="svc-link">Learn More <i data-lucide="arrow-right"></i></a>
+      </article>
+
+      <!-- Medical Checkups -->
+      <article class="service-card reveal">
+        <div class="svc-art">
+          <svg class="heartbeat" viewBox="0 0 220 90" aria-hidden="true">
+            <path d="M0 45 H55 L70 45 L82 12 L98 78 L112 45 H220"
+                  fill="none" stroke="#0B6E75" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h3>Medical Checkups</h3>
+        <p>Preventive health screenings and full-body checkup packages tailored to your age and risk profile.</p>
+        <a href="appointment.html" class="svc-link">Learn More <i data-lucide="arrow-right"></i></a>
+      </article>
+
+      <!-- Diagnostic Imaging -->
+      <article class="service-card reveal">
+        <div class="svc-art">
+          <div class="scanner">
+            <span class="scan-ring"></span>
+            <span class="scan-ring r2"></span>
+            <span class="scan-beam"></span>
+            <span class="scan-core"></span>
+          </div>
+        </div>
+        <h3>Diagnostic Imaging</h3>
+        <p>MRI, CT, ultrasound and digital X-ray with same-day reporting by senior radiologists.</p>
+        <a href="appointment.html" class="svc-link">Learn More <i data-lucide="arrow-right"></i></a>
+      </article>
+
+      <!-- Pharmacy -->
+      <article class="service-card reveal">
+        <div class="svc-art">
+          <div class="pharmacy-bin">
+            <span class="pb-lid"></span>
+            <span class="pb-body"></span>
+            <span class="pb-plus">+</span>
+          </div>
+        </div>
+        <h3>Pharmacy Services</h3>
+        <p>In-house pharmacy with verified prescriptions, home delivery and medication counselling.</p>
+        <a href="appointment.html" class="svc-link">Learn More <i data-lucide="arrow-right"></i></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY CHOOSE US ============ -->
+<section class="why section" id="why">
+  <div class="container why-grid">
+    <div class="why-media reveal">
+      <img src="https://i.pinimg.com/736x/e1/77/43/e177439b3c775d090d1adf3447ed0efa.jpg"
+           alt="Medicare modern medical facility" loading="lazy" />
+      <div class="why-badge">
+        <strong>12+</strong>
+        <small>Years of Experience</small>
+      </div>
+    </div>
+
+    <div class="why-content reveal">
+      <span class="eyebrow">WHY CHOOSE US</span>
+      <h2 class="section-title">Care You Can <span class="grad-text">Truly Trust</span></h2>
+      <p>We combine clinical excellence with a genuinely human experience — so every visit feels clear, calm and confident.</p>
+
+      <div class="why-list">
+        <div class="why-item"><span><i data-lucide="user-round-check"></i></span><div><h4>Experienced Medical Professionals</h4><p>Board-certified consultants with international training.</p></div></div>
+        <div class="why-item"><span><i data-lucide="cpu"></i></span><div><h4>Modern Medical Technology</h4><p>Advanced diagnostics and minimally invasive treatments.</p></div></div>
+        <div class="why-item"><span><i data-lucide="heart-handshake"></i></span><div><h4>Patient-Centered Treatment</h4><p>Care plans designed around your life, not just your symptoms.</p></div></div>
+        <div class="why-item"><span><i data-lucide="calendar-check"></i></span><div><h4>Easy Online Booking</h4><p>Book, reschedule or cancel appointments in seconds.</p></div></div>
+        <div class="why-item"><span><i data-lucide="siren"></i></span><div><h4>24/7 Emergency Support</h4><p>Always-on emergency and critical care services.</p></div></div>
+        <div class="why-item"><span><i data-lucide="wallet"></i></span><div><h4>Affordable Healthcare</h4><p>Transparent pricing and flexible payment options.</p></div></div>
+      </div>
+
+      <div class="why-stats">
+        <div><strong data-count="25" data-suffix="+">0</strong><small>Expert Doctors</small></div>
+        <div><strong data-count="15" data-suffix="+">0</strong><small>Departments</small></div>
+        <div><strong data-count="10000" data-suffix="+">0</strong><small>Happy Patients</small></div>
+        <div><strong data-count="12" data-suffix="+">0</strong><small>Years Experience</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="testimonials section" id="stories">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">PATIENT STORIES</span>
+      <h2 class="section-title">What Our Patients <span class="grad-text">Say</span></h2>
+    </div>
+
+    <div class="slider" id="slider">
+      <div class="slider-track" id="sliderTrack"></div>
+      <button class="slider-btn prev" id="slidePrev" aria-label="Previous testimonial"><i data-lucide="chevron-left"></i></button>
+      <button class="slider-btn next" id="slideNext" aria-label="Next testimonial"><i data-lucide="chevron-right"></i></button>
+      <div class="slider-dots" id="sliderDots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="faq section" id="faq">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">NEED TO KNOW?</span>
+      <h2 class="section-title">Frequently Asked <span class="grad-text">Questions</span></h2>
+    </div>
+
+    <div class="faq-list" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q">How can I book an appointment?<span class="faq-icon"></span></button>
+        <div class="faq-a"><p>Click “Book Appointment”, choose your department, select a doctor, pick a date and time, fill in your details and confirm. You’ll receive a booking number instantly.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Can I select my preferred doctor?<span class="faq-icon"></span></button>
+        <div class="faq-a"><p>Yes. You can browse our specialist directory, filter by department or experience, and book directly from any doctor’s profile.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">How do I cancel an appointment?<span class="faq-icon"></span></button>
+        <div class="faq-a"><p>Open your Patient Dashboard, locate the appointment and press “Cancel”. The slot is released immediately for other patients.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Are online consultations available?<span class="faq-icon"></span></button>
+        <div class="faq-a"><p>Yes. Many of our specialists offer secure video consultations. Select the “Online Consultation” option when booking.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">What should I bring to my appointment?<span class="faq-icon"></span></button>
+        <div class="faq-a"><p>Please bring a valid photo ID, your booking number, previous medical reports, and a list of any medications you currently take.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">How can I contact emergency services?<span class="faq-icon"></span></button>
+        <div class="faq-a"><p>Call our 24/7 emergency line at <strong>+1 (800) 555-0199</strong>. Our emergency department is staffed around the clock.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact section" id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <span class="eyebrow light">GET IN TOUCH</span>
+        <h2 class="section-title light">We’re Here to <span class="grad-text-light">Help You</span></h2>
+        <p class="contact-lead">Have a question about services, insurance or appointments? Our patient support team replies within one business day.</p>
+
+        <ul class="contact-list">
+          <li><span><i data-lucide="map-pin"></i></span><div><strong>Hospital Address</strong><p>24 Wellness Avenue, Medical District, Springfield, IL 62704</p></div></li>
+          <li><span><i data-lucide="phone"></i></span><div><strong>Phone Number</strong><p>+1 (800) 555-0199</p></div></li>
+          <li><span><i data-lucide="mail"></i></span><div><strong>Email</strong><p>support@medicare-health.com</p></div></li>
+          <li><span><i data-lucide="clock"></i></span><div><strong>Working Hours</strong><p>Mon – Sat: 8:00 AM – 8:00 PM · Emergency: 24/7</p></div></li>
+        </ul>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm" novalidate>
+        <h3>Send Us a Message</h3>
+
+        <div class="field">
+          <label for="cName">Full Name</label>
+          <input type="text" id="cName" name="name" placeholder="e.g. Sarah Mitchell" required />
+          <small class="err" data-err="cName"></small>
+        </div>
+
+        <div class="field">
+          <label for="cEmail">Email Address</label>
+          <input type="email" id="cEmail" name="email" placeholder="you@example.com" required />
+          <small class="err" data-err="cEmail"></small>
+        </div>
+
+        <div class="field">
+          <label for="cSubject">Subject</label>
+          <input type="text" id="cSubject" name="subject" placeholder="How can we help?" required />
+          <small class="err" data-err="cSubject"></small>
+        </div>
+
+        <div class="field">
+          <label for="cMessage">Message</label>
+          <textarea id="cMessage" name="message" rows="4" placeholder="Tell us a little more…" required></textarea>
+          <small class="err" data-err="cMessage"></small>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">
+          <i data-lucide="send"></i> Send Message
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="f-col">
+      <a href="index.html" class="brand brand-light">
+        <span class="brand-icon"><i data-lucide="heart-pulse"></i></span>
+        <span class="brand-text"><strong>MEDICARE</strong><small>Healthcare Made Simple.</small></span>
+      </a>
+      <p class="f-desc">A modern multi-specialty healthcare platform delivering compassionate, technology-driven care for every stage of life.</p>
+      <div class="socials">
+        <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+        <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+        <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+        <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+      </div>
+    </div>
+
+    <div class="f-col">
+      <h4>Quick Links</h4>
+      <ul class="f-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#doctors">Doctors</a></li>
+        <li><a href="#specialties">Specialties</a></li>
+        <li><a href="#services">Services</a></li>
+      </ul>
+    </div>
+
+    <div class="f-col">
+      <h4>Patient Resources</h4>
+      <ul class="f-links">
+        <li><a href="appointment.html">Book Appointment</a></li>
+        <li><a href="dashboard.html">Patient Dashboard</a></li>
+        <li><a href="#faq">FAQs</a></li>
+        <li><a href="#contact">Patient Support</a></li>
+      </ul>
+    </div>
+
+    <div class="f-col">
+      <h4>Contact</h4>
+      <ul class="f-contact">
+        <li><i data-lucide="map-pin"></i> 24 Wellness Avenue, Springfield, IL 62704</li>
+        <li><i data-lucide="phone"></i> +1 (800) 555-0199</li>
+        <li><i data-lucide="mail"></i> support@medicare-health.com</li>
+        <li><i data-lucide="clock"></i> Mon–Sat: 8:00 AM – 8:00 PM</li>
+      </ul>
+
+      <form class="newsletter" id="newsletterForm" novalidate>
+        <label for="nlEmail">Subscribe to our newsletter</label>
+        <div class="nl-row">
+          <input type="email" id="nlEmail" placeholder="Your email address" required />
+          <button type="submit" class="btn btn-primary btn-sm"><i data-lucide="send"></i></button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p>© <span id="year"></span> MEDICARE. All rights reserved.</p>
+    <div class="fb-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms &amp; Conditions</a>
+    </div>
+  </div>
+</footer>
+
+<button class="scroll-top" id="scrollTop" aria-label="Scroll to top"><i data-lucide="arrow-up"></i></button>
+<div class="toast-wrap" id="toastWrap" aria-live="polite"></div>
+
+<script src="https://unpkg.com/lucide@0.451.0/dist/umd/lucide.min.js"></script>
+<script src="js/doctors.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/reviews.js"></script>
+<script src="js/main.js"></script>
+<script src="js/hero-network.js"></script>
+</body>
+</html>

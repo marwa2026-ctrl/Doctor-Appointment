@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Patient Dashboard — MEDICARE</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css" />
+<link rel="stylesheet" href="css/dashboard.css" />
+</head>
+<body data-page="dashboard">
+
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand" aria-label="Medicare home">
+      <span class="brand-icon"><i data-lucide="heart-pulse"></i></span>
+      <span class="brand-text"><strong>MEDICARE</strong><small>Healthcare Made Simple.</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="index.html#home">Home</a>
+      <a href="index.html#about">About Us</a>
+      <a href="index.html#doctors">Doctors</a>
+      <a href="index.html#services">Services</a>
+      <a href="index.html#specialties">Specialties</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="navSearch" aria-label="Search doctors"><i data-lucide="search"></i></button>
+      <div id="authArea" class="auth-area"></div>
+      <a href="appointment.html" class="btn btn-primary btn-sm">Book Appointment</a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu"><i data-lucide="menu"></i></button>
+    </div>
+  </div>
+</header>
+
+<aside class="sidebar" id="sidebar" aria-label="Mobile navigation">
+  <div class="sidebar-head">
+    <span class="brand-icon"><i data-lucide="heart-pulse"></i></span>
+    <strong>MEDICARE</strong>
+    <button class="icon-btn" id="sidebarClose" aria-label="Close menu"><i data-lucide="x"></i></button>
+  </div>
+  <nav class="sidebar-links">
+    <a href="index.html#home">Home</a>
+    <a href="index.html#about">About Us</a>
+    <a href="index.html#doctors">Doctors</a>
+    <a href="index.html#services">Services</a>
+    <a href="index.html#specialties">Specialties</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+  <div class="sidebar-foot" id="sidebarAuth"></div>
+</aside>
+<div class="scrim" id="scrim"></div>
+
+<main class="dash-wrap">
+  <div class="container">
+    <div class="dash-head">
+      <div>
+        <h1>Welcome back, <span class="grad-text" id="dashName">Patient</span></h1>
+        <p>Manage your appointments and profile in one place.</p>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <a href="appointment.html" class="btn btn-primary"><i data-lucide="calendar-plus"></i> Book Appointment</a>
+        <button class="btn btn-ghost" id="dashLogout"><i data-lucide="log-out"></i> Logout</button>
+      </div>
+    </div>
+
+    <div class="dash-grid">
+      <aside class="profile-card" id="profileCard"></aside>
+
+      <div class="dash-panels">
+        <section class="dash-panel">
+          <div class="dash-panel-head">
+            <h2>Upcoming Appointments</h2>
+            <span class="count-badge" id="upcomingCount">0</span>
+          </div>
+          <div id="upcomingList"></div>
+        </section>
+
+        <section class="dash-panel">
+          <div class="dash-panel-head">
+            <h2>Appointment History</h2>
+            <span class="count-badge" id="historyCount">0</span>
+          </div>
+          <div id="historyList"></div>
+        </section>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="f-col">
+      <a href="index.html" class="brand brand-light">
+        <span class="brand-icon"><i data-lucide="heart-pulse"></i></span>
+        <span class="brand-text"><strong>MEDICARE</strong><small>Healthcare Made Simple.</small></span>
+      </a>
+      <p class="f-desc">A modern multi-specialty healthcare platform delivering compassionate, technology-driven care for every stage of life.</p>
+      <div class="socials">
+        <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+        <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+        <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+        <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+      </div>
+    </div>
+    <div class="f-col">
+      <h4>Quick Links</h4>
+      <ul class="f-links">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#about">About Us</a></li>
+        <li><a href="index.html#doctors">Doctors</a></li>
+        <li><a href="index.html#specialties">Specialties</a></li>
+        <li><a href="index.html#services">Services</a></li>
+      </ul>
+    </div>
+    <div class="f-col">
+      <h4>Patient Resources</h4>
+      <ul class="f-links">
+        <li><a href="appointment.html">Book Appointment</a></li>
+        <li><a href="dashboard.html">Patient Dashboard</a></li>
+        <li><a href="index.html#faq">FAQs</a></li>
+        <li><a href="index.html#contact">Patient Support</a></li>
+      </ul>
+    </div>
+    <div class="f-col">
+      <h4>Contact</h4>
+      <ul class="f-contact">
+        <li><i data-lucide="map-pin"></i> 24 Wellness Avenue, Springfield, IL 62704</li>
+        <li><i data-lucide="phone"></i> +1 (800) 555-0199</li>
+        <li><i data-lucide="mail"></i> support@medicare-health.com</li>
+        <li><i data-lucide="clock"></i> Mon–Sat: 8:00 AM – 8:00 PM</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© <span id="year"></span> MEDICARE. All rights reserved.</p>
+    <div class="fb-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms &amp; Conditions</a>
+    </div>
+  </div>
+</footer>
+
+<button class="scroll-top" id="scrollTop" aria-label="Scroll to top"><i data-lucide="arrow-up"></i></button>
+<div class="toast-wrap" id="toastWrap" aria-live="polite"></div>
+
+<script src="https://unpkg.com/lucide@0.451.0/dist/umd/lucide.min.js"></script>
+<script src="js/doctors.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/reviews.js"></script>
+<script src="js/main.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

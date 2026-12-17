@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Create Account — MEDICARE</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css" />
+<link rel="stylesheet" href="css/auth.css" />
+</head>
+<body data-page="signup" class="auth-page">
+
+<div class="auth-shell">
+  <div class="auth-visual">
+    <span class="floater f1"><i data-lucide="heart-pulse"></i></span>
+    <span class="floater f2"><i data-lucide="activity"></i></span>
+    <span class="floater f4"><i data-lucide="pill"></i></span>
+
+    <div class="stethoscope">
+      <svg class="steth-svg" viewBox="0 0 320 340" aria-hidden="true">
+        <defs>
+          <radialGradient id="chestG" cx="35%" cy="28%" r="75%">
+            <stop offset="0%" stop-color="#ffffff"/><stop offset="38%" stop-color="#dbe6ea"/>
+            <stop offset="72%" stop-color="#9fb4bb"/><stop offset="100%" stop-color="#6d858e"/>
+          </radialGradient>
+          <linearGradient id="tubeG" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#2f7f8b"/><stop offset="55%" stop-color="#0B6E75"/><stop offset="100%" stop-color="#0d4d55"/>
+          </linearGradient>
+          <linearGradient id="metalG" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#f2f7f8"/><stop offset="100%" stop-color="#8ea6ad"/>
+          </linearGradient>
+          <filter id="softDrop" x="-30%" y="-30%" width="160%" height="160%">
+            <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#0B6E75" flood-opacity=".28"/>
+          </filter>
+        </defs>
+        <g filter="url(#softDrop)">
+          <path d="M150 236 C 100 226 64 188 70 142 C 77 94 122 64 168 76 C 206 86 226 110 232 128" fill="none" stroke="url(#tubeG)" stroke-width="15" stroke-linecap="round"/>
+          <path d="M232 128 C 236 108 240 96 252 84" fill="none" stroke="url(#tubeG)" stroke-width="12" stroke-linecap="round"/>
+          <path d="M232 128 C 222 110 212 98 200 90" fill="none" stroke="url(#tubeG)" stroke-width="12" stroke-linecap="round"/>
+          <circle cx="252" cy="84" r="13" fill="url(#metalG)" stroke="#6d858e" stroke-width="2"/>
+          <circle cx="200" cy="90" r="13" fill="url(#metalG)" stroke="#6d858e" stroke-width="2"/>
+          <circle cx="150" cy="236" r="46" fill="url(#chestG)" stroke="#7d949c" stroke-width="3"/>
+          <circle cx="150" cy="236" r="30" fill="none" stroke="rgba(255,255,255,.78)" stroke-width="4"/>
+          <circle cx="150" cy="236" r="14" fill="#0B6E75" opacity=".55"/>
+        </g>
+      </svg>
+    </div>
+    <div class="auth-platform"></div>
+  </div>
+
+  <div class="auth-form">
+    <a href="index.html" class="brand">
+      <span class="brand-icon"><i data-lucide="heart-pulse"></i></span>
+      <span class="brand-text"><strong>MEDICARE</strong><small>Healthcare Made Simple.</small></span>
+    </a>
+
+    <h1>Create Your Account</h1>
+    <p>Join Medicare and take control of your healthcare journey.</p>
+
+    <div class="alert" id="authAlert" role="alert"></div>
+
+    <form id="signupForm" novalidate>
+      <div class="field">
+        <label for="suName">Full Name</label>
+        <input type="text" id="suName" placeholder="e.g. Sarah Mitchell" autocomplete="name" />
+        <small class="err" data-err="suName"></small>
+      </div>
+
+      <div class="field">
+        <label for="suEmail">Email Address</label>
+        <input type="email" id="suEmail" placeholder="you@example.com" autocomplete="email" />
+        <small class="err" data-err="suEmail"></small>
+      </div>
+
+      <div class="field">
+        <label for="suPhone">Phone Number</label>
+        <input type="tel" id="suPhone" placeholder="+1 (555) 000-0000" autocomplete="tel" />
+        <small class="err" data-err="suPhone"></small>
+      </div>
+
+      <div class="field">
+        <label for="suPassword">Password</label>
+        <div class="pw-wrap">
+          <input type="password" id="suPassword" placeholder="At least 6 characters" autocomplete="new-password" />
+          <button type="button" class="pw-toggle" aria-label="Show password"><i data-lucide="eye"></i></button>
+        </div>
+        <small class="err" data-err="suPassword"></small>
+      </div>
+
+      <div class="field">
+        <label for="suConfirm">Confirm Password</label>
+        <div class="pw-wrap">
+          <input type="password" id="suConfirm" placeholder="Repeat your password" autocomplete="new-password" />
+          <button type="button" class="pw-toggle" aria-label="Show password"><i data-lucide="eye"></i></button>
+        </div>
+        <small class="err" data-err="suConfirm"></small>
+      </div>
+
+      <label class="check" style="margin-bottom:6px">
+        <input type="checkbox" id="suTerms" /> I agree to the Terms &amp; Conditions
+      </label>
+      <small class="err" id="suTermsErr" style="display:block;margin-bottom:14px"></small>
+
+      <button type="submit" class="btn btn-primary btn-block btn-lg">Create Account</button>
+    </form>
+
+    <p class="auth-alt">Already have an account? <a href="login.html" class="auth-link" id="loginLink">Sign In</a></p>
+  </div>
+</div>
+
+<div class="toast-wrap" id="toastWrap" aria-live="polite"></div>
+<script src="https://unpkg.com/lucide@0.451.0/dist/umd/lucide.min.js"></script>
+<script src="js/doctors.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/reviews.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
